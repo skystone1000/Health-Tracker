@@ -64,6 +64,7 @@ locally in your browser.
 | `npm run typecheck` | `tsc --noEmit` |
 | `npm run build` | Type-check + production build to `dist/` |
 | `npm run preview` | Serve the production build locally |
+| `npm run vectors` | Regenerate the golden vectors in `spec/` for the Android port (`npm test` fails when they are stale) |
 
 ## Documentation — start here to understand or extend the app
 

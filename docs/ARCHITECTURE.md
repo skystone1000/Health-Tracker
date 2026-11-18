@@ -133,6 +133,13 @@ nutrition inside a component, add a function to `core/` instead.
   activity log. Categories are **system-scoped data** (a Zod refinement), added
   as key lists, not code branches.
 
+- **Golden vectors for the Android port** — the Kotlin client re-implements
+  `core/` rather than running it, so parity is enforced by data: Vitest tests
+  export input/expected cases to `spec/vectors/<fn>.json` (with the git sha
+  and sha256 of any seed files used). `npm run vectors` writes them; plain
+  `npm test` *checks* them and fails when core logic changed without
+  regenerated vectors. The Android repo syncs `spec/` and replays every case.
+
 ## Data flow examples
 
 - **Onboarding → targets:** form → `UserProfileSchema` validate → store
