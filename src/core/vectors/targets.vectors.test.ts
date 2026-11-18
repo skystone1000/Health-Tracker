@@ -17,7 +17,6 @@ type Case = { name: string; input: Record<string, unknown>; expected: unknown };
 const SEXES = ["male", "female"] as const;
 const ACTIVITIES: ActivityLevel[] = ["sedentary", "light", "moderate", "active", "veryActive"];
 const GOALS = ["lose", "maintain", "gain"] as const;
-const DIETS = ["veg", "nonveg", "vegan"] as const;
 const WORK_TYPES = ["desk", "onFeet", "physicalLabor", "athlete"] as const;
 // 2/120 are the schema limits; 17/18, 50/51 are bracket edges for female and
 // male-adolescent; 51 starts the female 51+ bracket.
@@ -55,16 +54,15 @@ describe("targets golden vectors", () => {
     for (const sex of SEXES)
       for (const activityLevel of ACTIVITIES)
         for (const goal of GOALS)
-          for (const dietType of DIETS)
             for (const age of AGES)
               for (const weightKg of WEIGHTS) {
                 // Rotate work type deterministically so every value is exercised.
                 const workType = WORK_TYPES[n % WORK_TYPES.length];
                 const heightCm = sex === "male" ? 150 + (n % 7) * 5 : 145 + (n % 7) * 5;
                 n++;
-                const p = profile({ sex, activityLevel, goal, dietType, age, weightKg, heightCm, workType });
+                const p = profile({ sex, activityLevel, goal, age, weightKg, heightCm, workType });
                 cases.push({
-                  name: `${sex} ${activityLevel} ${goal} ${dietType} age${age} ${weightKg}kg ${workType}`,
+                  name: `${sex} ${activityLevel} ${goal} age${age} ${weightKg}kg ${workType}`,
                   input: { profile: p, rda: RDA_REF },
                   expected: computeTargets(p, rda),
                 });
