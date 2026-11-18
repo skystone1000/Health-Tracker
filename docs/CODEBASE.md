@@ -24,7 +24,7 @@ src/core/                    PURE logic (no React/DOM) — every file has a test
   random.ts                  mulberry32/hashSeed/shuffle/pickWeighted (seeded, pure)
   vectors/write.ts           writeVectors(): writes (VECTORS=write) or checks spec/vectors/<fn>.json; auto-hashes every {"$seed"} ref
   vectors/write.test.ts      Unit test for the $seed-ref collector
-  vectors/*.vectors.test.ts  Golden-vector exporters for the Android port (rng; dates; yoga-content seed)
+  vectors/*.vectors.test.ts  Golden-vector exporters for the Android port (rng; dates; yoga-content seed; targets)
   food-groups.ts             PlateGroup taxonomy, ICMR daily quotas, portion bounds, quantityForKcal
   day-planner.ts             meal templates + slot selection + balanceDay -> one balanced day
   week-planner.ts            generateWeekPlan / regenerateDayInWeek / scoreWeek (Layer 4)
