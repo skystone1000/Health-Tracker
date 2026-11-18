@@ -63,7 +63,26 @@ function hashSeeds(files: string[]): Record<string, string> {
   return out;
 }
 
-/** Write (VECTORS=write) or check (default) `spec/vectors/<fn>.json`. */
+/** File names referenced by `{"$seed": "<file>"}` objects anywhere in `value`. */
+export function collectSeedRefs(value: unknown, out: Set<string>): void {
+  if (Array.isArray(value)) {
+    for (const v of value) collectSeedRefs(v, out);
+  } else if (value && typeof value === "object") {
+    const obj = value as Record<string, unknown>;
+    const keys = Object.keys(obj);
+    if (keys.length === 1 && keys[0] === "$seed" && typeof obj.$seed === "string") {
+      out.add(obj.$seed);
+    } else {
+      for (const k of keys) collectSeedRefs(obj[k], out);
+    }
+  }
+}
+
+/**
+ * Write (VECTORS=write) or check (default) `spec/vectors/<fn>.json`.
+ * Seeds referenced via `{"$seed": file}` in any case input are hashed automatically;
+ * `seedFiles` only needs to list seeds used without a reference.
+ */
 export function writeVectors(
   fn: string,
   specVersion: number,
@@ -71,11 +90,13 @@ export function writeVectors(
   tolerance?: VectorTolerance,
   seedFiles: string[] = [],
 ): void {
+  const refs = new Set(seedFiles);
+  for (const c of cases) collectSeedRefs(c.input, refs);
   const file: VectorFile = {
     fn,
     specVersion,
     ...(tolerance ? { tolerance } : {}),
-    generatedBy: { core: gitSha(), seedHashes: hashSeeds(seedFiles) },
+    generatedBy: { core: gitSha(), seedHashes: hashSeeds([...refs]) },
     cases,
   };
   const path = resolve(VECTORS_DIR, `${fn}.json`);
