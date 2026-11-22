@@ -45,6 +45,8 @@ const SPLITS: MacroSplit[] = [
   { proteinPct: 10, fatPct: 60, carbsPct: 30 },
   { proteinPct: 25, fatPct: 0, carbsPct: 75 },
   { proteinPct: 40, fatPct: 30, carbsPct: 30 },
+  // Fat and carbs both 0: the fat share is 0/0, so fat and carbs grams are NaN (written as null).
+  { proteinPct: 100, fatPct: 0, carbsPct: 0 },
 ];
 
 describe("targets golden vectors", () => {

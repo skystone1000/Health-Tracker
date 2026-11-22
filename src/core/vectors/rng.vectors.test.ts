@@ -46,8 +46,8 @@ describe("rng golden vectors", () => {
   });
 
   it("pickWeighted", () => {
-    // Weights are JSON numbers; null stands for NaN (JSON has no NaN).
-    const pools: { name: string; items: { id: string; w: number | null }[] }[] = [
+    // Weights are JSON numbers; null stands for NaN and "Infinity" for Infinity (JSON has neither).
+    const pools: { name: string; items: { id: string; w: number | null | "Infinity" }[] }[] = [
       { name: "empty", items: [] },
       { name: "single", items: [{ id: "a", w: 2 }] },
       {
@@ -65,6 +65,15 @@ describe("rng golden vectors", () => {
         ],
       },
       {
+        // An infinite weight is unusable like NaN: it would swallow every roll.
+        name: "infinite",
+        items: [
+          { id: "inf", w: "Infinity" },
+          { id: "ok1", w: 2 },
+          { id: "ok2", w: 1 },
+        ],
+      },
+      {
         name: "all-unusable",
         items: [
           { id: "zero", w: 0 },
@@ -79,7 +88,7 @@ describe("rng golden vectors", () => {
         const rng = mulberry32(seed);
         const expected = Array.from(
           { length: 8 },
-          () => pickWeighted(pool.items, (it) => (it.w === null ? NaN : it.w), rng)?.id ?? null,
+          () => pickWeighted(pool.items, (it) => (it.w === null ? NaN : it.w === "Infinity" ? Infinity : it.w), rng)?.id ?? null,
         );
         cases.push({
           name: `seed ${seed} ${pool.name}`,

@@ -10,7 +10,8 @@ describe("collectSeedRefs", () => {
 
   it("ignores objects with extra keys next to $seed and plain values", () => {
     const out = new Set<string>();
-    collectSeedRefs({ x: 1, y: "s", z: [] }, out);
+    collectSeedRefs({ x: 1, y: "s", z: [], ref: { $seed: "foods.default.json", note: "not a ref" } }, out);
+    collectSeedRefs({ $seed: 42 }, out);
     expect(out.size).toBe(0);
   });
 });
