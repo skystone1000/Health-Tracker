@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "exportedAt": "2026-01-05T07:30:00.000Z",
+  "profile": {
+    "age": 40,
+    "sex": "male",
+    "heightCm": 175,
+    "weightKg": 80,
+    "activityLevel": "light",
+    "avatarColor": "teal"
+  },
+  "customFoods": [],
+  "foodOverrides": {},
+  "customRecipes": [],
+  "plans": [
+    {
+      "id": "plan-2025-11-20",
+      "date": "2025-11-20",
+      "meals": [
+        {
+          "name": "Dinner"
+        }
+      ]
+    }
+  ],
+  "theme": "dark",
+  "futureSlice": [
+    {
+      "a": 1
+    }
+  ],
+  "medicineStock": [
+    {
+      "medicineId": "paracetamol",
+      "quantity": 1,
+      "reminder": {
+        "at": "08:00"
+      }
+    }
+  ]
+}

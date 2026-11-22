@@ -1,0 +1,903 @@
+{
+  "version": 1,
+  "exportedAt": "2026-03-04T09:15:00.000Z",
+  "profile": {
+    "id": "local",
+    "name": "Asha",
+    "age": 34,
+    "sex": "female",
+    "heightCm": 162,
+    "weightKg": 58.5,
+    "activityLevel": "moderate",
+    "workType": "desk",
+    "goal": "maintain",
+    "dietType": "veg",
+    "exclusions": [
+      "peanut"
+    ],
+    "plannerMode": "mealBuilder"
+  },
+  "customFoods": [
+    {
+      "id": "rice-white-cooked-2",
+      "name": "Rice, white (cooked) (home)",
+      "aliases": [
+        "Chawal",
+        "Steamed rice",
+        "Boiled rice"
+      ],
+      "category": "Grains & Cereals",
+      "dietTypes": [
+        "veg",
+        "vegan"
+      ],
+      "allergens": [],
+      "servingUnit": "g",
+      "referenceQuantity": 100,
+      "nutrients": {
+        "energy_kcal": 130,
+        "macros": {
+          "protein_g": 2.7,
+          "carbs_g": 28,
+          "fiber_g": 0.4,
+          "fat_g": 0.3,
+          "sugar_g": 0.1
+        },
+        "vitamins": {
+          "vit_a_ug": 0,
+          "vit_c_mg": 0,
+          "vit_d_ug": 0,
+          "thiamin_b1_mg": 0.02,
+          "riboflavin_b2_mg": 0.01,
+          "niacin_b3_mg": 0.4,
+          "folate_b9_ug": 3,
+          "vit_b12_ug": 0,
+          "vit_e_mg": 0.04,
+          "vit_k_ug": 0
+        },
+        "minerals": {
+          "calcium_mg": 10,
+          "iron_mg": 0.2,
+          "magnesium_mg": 12,
+          "potassium_mg": 35,
+          "sodium_mg": 1,
+          "zinc_mg": 0.5,
+          "phosphorus_mg": 43,
+          "selenium_ug": 7.5
+        }
+      },
+      "evidences": [
+        {
+          "source": "USDA FoodData Central",
+          "ref": "FDC 169756",
+          "value_seen": "130 kcal, 2.69 g protein /100g",
+          "url": "https://fdc.nal.usda.gov/food-search?query=rice%2C%20white%2C%20long-grain%2C%20cooked"
+        },
+        {
+          "source": "IFCT 2017 (ICMR-NIN)",
+          "ref": "Cereal grains — rice raw milled, cooked basis",
+          "value_seen": "~130 kcal /100g cooked",
+          "url": "https://www.nin.res.in/ebooks/IFCT2017.pdf"
+        },
+        {
+          "source": "Open Food Facts",
+          "ref": "Cooked white rice products",
+          "value_seen": "128–132 kcal /100g",
+          "url": "https://world.openfoodfacts.org/cgi/search.pl?search_terms=rice%2C%20white%2C%20long-grain%2C%20cooked"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "lastReviewed": "2026-06-15"
+      },
+      "source": "default",
+      "editable": true,
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "region": "Pan-Indian",
+      "prep": "boiled",
+      "itemType": "ingredient"
+    }
+  ],
+  "foodOverrides": {
+    "rice-white-cooked": {
+      "id": "rice-white-cooked",
+      "name": "Rice, white (cooked)",
+      "aliases": [
+        "Chawal",
+        "Steamed rice",
+        "Boiled rice"
+      ],
+      "category": "Grains & Cereals",
+      "dietTypes": [
+        "veg",
+        "vegan"
+      ],
+      "allergens": [],
+      "servingUnit": "g",
+      "referenceQuantity": 100,
+      "nutrients": {
+        "energy_kcal": 140,
+        "macros": {
+          "protein_g": 2.7,
+          "carbs_g": 28,
+          "fiber_g": 0.4,
+          "fat_g": 0.3,
+          "sugar_g": 0.1
+        },
+        "vitamins": {
+          "vit_a_ug": 0,
+          "vit_c_mg": 0,
+          "vit_d_ug": 0,
+          "thiamin_b1_mg": 0.02,
+          "riboflavin_b2_mg": 0.01,
+          "niacin_b3_mg": 0.4,
+          "folate_b9_ug": 3,
+          "vit_b12_ug": 0,
+          "vit_e_mg": 0.04,
+          "vit_k_ug": 0
+        },
+        "minerals": {
+          "calcium_mg": 10,
+          "iron_mg": 0.2,
+          "magnesium_mg": 12,
+          "potassium_mg": 35,
+          "sodium_mg": 1,
+          "zinc_mg": 0.5,
+          "phosphorus_mg": 43,
+          "selenium_ug": 7.5
+        }
+      },
+      "evidences": [
+        {
+          "source": "USDA FoodData Central",
+          "ref": "FDC 169756",
+          "value_seen": "130 kcal, 2.69 g protein /100g",
+          "url": "https://fdc.nal.usda.gov/food-search?query=rice%2C%20white%2C%20long-grain%2C%20cooked"
+        },
+        {
+          "source": "IFCT 2017 (ICMR-NIN)",
+          "ref": "Cereal grains — rice raw milled, cooked basis",
+          "value_seen": "~130 kcal /100g cooked",
+          "url": "https://www.nin.res.in/ebooks/IFCT2017.pdf"
+        },
+        {
+          "source": "Open Food Facts",
+          "ref": "Cooked white rice products",
+          "value_seen": "128–132 kcal /100g",
+          "url": "https://world.openfoodfacts.org/cgi/search.pl?search_terms=rice%2C%20white%2C%20long-grain%2C%20cooked"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "lastReviewed": "2026-06-15"
+      },
+      "source": "default",
+      "editable": true,
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "region": "Pan-Indian",
+      "prep": "boiled",
+      "itemType": "ingredient"
+    }
+  },
+  "customRecipes": [
+    {
+      "id": "dal-tadka-2",
+      "name": "Dal Tadka (mine)",
+      "cuisine": "Indian",
+      "dietTypes": [
+        "veg",
+        "vegan"
+      ],
+      "baseFoodIds": [
+        "toor-dal-cooked"
+      ],
+      "servings": 2,
+      "ingredients": [
+        {
+          "foodId": "toor-dal-cooked",
+          "quantity": 300
+        }
+      ],
+      "steps": [
+        "Boil toor dal with turmeric and salt until soft.",
+        "Prepare a tadka of cumin, garlic and dry chillies in a little oil.",
+        "Pour the tadka over the dal and simmer for 2 minutes."
+      ],
+      "notes": "Classic everyday dal. For vegan, temper in oil instead of ghee.",
+      "references": [
+        {
+          "title": "Dal Tadka method",
+          "source": "Nutritionix recipe reference",
+          "url": "https://www.nutritionix.com/search?q=dal%20tadka",
+          "kind": "recipe"
+        },
+        {
+          "title": "Dal Tadka nutrient basis",
+          "source": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-search?query=pigeon%20peas%2C%20mature%20seeds%2C%20cooked",
+          "kind": "nutrition"
+        }
+      ],
+      "mealTypes": [],
+      "source": "default"
+    }
+  ],
+  "plans": [
+    {
+      "id": "plan-2026-03-02",
+      "date": "2026-03-02",
+      "meals": [
+        {
+          "name": "Breakfast",
+          "items": [
+            {
+              "foodId": "rice-white-cooked",
+              "quantity": 1.5
+            }
+          ]
+        },
+        {
+          "name": "Lunch",
+          "items": []
+        }
+      ]
+    },
+    {
+      "id": "plan-2026-03-03",
+      "date": "2026-03-03",
+      "meals": []
+    }
+  ],
+  "fitness": {
+    "experience": "beginner",
+    "daysPerWeek": 3,
+    "equipment": [
+      "bodyweight",
+      "dumbbell"
+    ],
+    "goal": "general",
+    "splitPreference": "fullBody",
+    "limitations": [
+      "knee"
+    ],
+    "yogaGoal": "flexibility",
+    "yogaLevel": "beginner"
+  },
+  "customExercises": [
+    {
+      "id": "pushup-2",
+      "name": "Push-up (custom)",
+      "aliases": [
+        "press-up"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "shoulders",
+        "core"
+      ],
+      "region": "upper",
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "metValue": 3.8,
+      "instructions": [
+        "Start in a high plank with hands slightly wider than shoulders.",
+        "Lower your chest toward the floor, keeping elbows ~45° from the torso.",
+        "Press back up to full elbow extension without letting the hips sag."
+      ],
+      "cues": [
+        "Brace the core",
+        "Keep a straight line head-to-heels"
+      ],
+      "defaultSets": 3,
+      "defaultReps": 12,
+      "evidences": [
+        {
+          "source": "Compendium of Physical Activities (2011)",
+          "ref": "code 02054 calisthenics, light-moderate",
+          "value_seen": "MET 3.8"
+        },
+        {
+          "source": "ExRx.net",
+          "ref": "Push-up exercise directory",
+          "url": "https://exrx.net/WeightExercises/PectoralSternal/BWPushup"
+        },
+        {
+          "source": "NSCA Essentials of Strength Training and Conditioning",
+          "ref": "3rd ed., bodyweight pressing"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "lastReviewed": "2026-06-17"
+      },
+      "source": "default"
+    }
+  ],
+  "exerciseOverrides": {
+    "pushup": {
+      "id": "pushup",
+      "name": "Push-up",
+      "aliases": [
+        "press-up"
+      ],
+      "primaryMuscles": [
+        "chest"
+      ],
+      "secondaryMuscles": [
+        "triceps",
+        "shoulders",
+        "core"
+      ],
+      "region": "upper",
+      "equipment": [
+        "bodyweight"
+      ],
+      "difficulty": "beginner",
+      "metValue": 4.3,
+      "instructions": [
+        "Start in a high plank with hands slightly wider than shoulders.",
+        "Lower your chest toward the floor, keeping elbows ~45° from the torso.",
+        "Press back up to full elbow extension without letting the hips sag."
+      ],
+      "cues": [
+        "Brace the core",
+        "Keep a straight line head-to-heels"
+      ],
+      "defaultSets": 3,
+      "defaultReps": 12,
+      "evidences": [
+        {
+          "source": "Compendium of Physical Activities (2011)",
+          "ref": "code 02054 calisthenics, light-moderate",
+          "value_seen": "MET 3.8"
+        },
+        {
+          "source": "ExRx.net",
+          "ref": "Push-up exercise directory",
+          "url": "https://exrx.net/WeightExercises/PectoralSternal/BWPushup"
+        },
+        {
+          "source": "NSCA Essentials of Strength Training and Conditioning",
+          "ref": "3rd ed., bodyweight pressing"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "lastReviewed": "2026-06-17"
+      },
+      "source": "default"
+    }
+  },
+  "customAsanas": [
+    {
+      "id": "tadasana-2",
+      "sanskritName": "Tadasana",
+      "englishName": "Mountain Pose (custom)",
+      "aliases": [
+        "samasthiti"
+      ],
+      "family": "standing",
+      "difficulty": "beginner",
+      "metValue": 2.5,
+      "focus": [
+        "balance",
+        "flexibility"
+      ],
+      "steps": [
+        "Stand with the feet together or hip-width, weight even across both soles.",
+        "Lengthen the spine, roll the shoulders back and down, and breathe steadily."
+      ],
+      "benefits": [
+        "Improves posture and alignment",
+        "Builds steadiness and body awareness"
+      ],
+      "cons": [
+        "Looks simple but easy to collapse the posture without attention"
+      ],
+      "contraindications": [
+        "low-blood-pressure"
+      ],
+      "styles": [
+        "hatha",
+        "iyengar",
+        "vinyasa"
+      ],
+      "tags": [
+        "foundational",
+        "posture",
+        "standing"
+      ],
+      "counterAsanaIds": [],
+      "defaultHoldSec": 30,
+      "evidences": [
+        {
+          "source": "Light on Yoga — B.K.S. Iyengar (1966)",
+          "ref": "Tadasana"
+        },
+        {
+          "source": "Yoga Journal pose library",
+          "ref": "Mountain Pose",
+          "url": "https://www.yogajournal.com/poses/mountain-pose/"
+        },
+        {
+          "source": "Compendium of Physical Activities (2011)",
+          "ref": "code 02150 hatha yoga",
+          "value_seen": "MET 2.5"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "lastReviewed": "2026-06-17"
+      },
+      "source": "default"
+    }
+  ],
+  "asanaOverrides": {
+    "tadasana": {
+      "id": "tadasana",
+      "sanskritName": "Tadasana",
+      "englishName": "Mountain Pose",
+      "aliases": [
+        "samasthiti"
+      ],
+      "family": "standing",
+      "difficulty": "beginner",
+      "metValue": 2.5,
+      "focus": [
+        "balance",
+        "flexibility"
+      ],
+      "steps": [
+        "Stand with the feet together or hip-width, weight even across both soles.",
+        "Lengthen the spine, roll the shoulders back and down, and breathe steadily."
+      ],
+      "benefits": [
+        "Improves posture and alignment",
+        "Builds steadiness and body awareness"
+      ],
+      "cons": [
+        "Looks simple but easy to collapse the posture without attention"
+      ],
+      "contraindications": [
+        "low-blood-pressure"
+      ],
+      "styles": [
+        "hatha",
+        "iyengar",
+        "vinyasa"
+      ],
+      "tags": [
+        "foundational",
+        "posture",
+        "standing"
+      ],
+      "counterAsanaIds": [],
+      "defaultHoldSec": 45,
+      "evidences": [
+        {
+          "source": "Light on Yoga — B.K.S. Iyengar (1966)",
+          "ref": "Tadasana"
+        },
+        {
+          "source": "Yoga Journal pose library",
+          "ref": "Mountain Pose",
+          "url": "https://www.yogajournal.com/poses/mountain-pose/"
+        },
+        {
+          "source": "Compendium of Physical Activities (2011)",
+          "ref": "code 02150 hatha yoga",
+          "value_seen": "MET 2.5"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "lastReviewed": "2026-06-17"
+      },
+      "source": "default"
+    }
+  },
+  "workoutRoutines": [
+    {
+      "id": "routine-fullBody-3-general",
+      "name": "3-day Full-body",
+      "splitType": "fullBody",
+      "daysPerWeek": 3,
+      "days": [
+        {
+          "label": "Day 1 · Full body",
+          "region": "fullBody",
+          "items": [
+            {
+              "exerciseId": "pushup",
+              "sets": [
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                }
+              ]
+            },
+            {
+              "exerciseId": "bodyweight-squat",
+              "sets": [
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                }
+              ]
+            },
+            {
+              "exerciseId": "lateral-raise",
+              "sets": [
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                }
+              ]
+            },
+            {
+              "exerciseId": "plank",
+              "sets": [
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Day 2 · Full body",
+          "region": "fullBody",
+          "items": [
+            {
+              "exerciseId": "pushup",
+              "sets": [
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                }
+              ]
+            },
+            {
+              "exerciseId": "bodyweight-squat",
+              "sets": [
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                }
+              ]
+            },
+            {
+              "exerciseId": "lateral-raise",
+              "sets": [
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                }
+              ]
+            },
+            {
+              "exerciseId": "plank",
+              "sets": [
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "label": "Day 3 · Full body",
+          "region": "fullBody",
+          "items": [
+            {
+              "exerciseId": "pushup",
+              "sets": [
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                }
+              ]
+            },
+            {
+              "exerciseId": "bodyweight-squat",
+              "sets": [
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                }
+              ]
+            },
+            {
+              "exerciseId": "lateral-raise",
+              "sets": [
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                }
+              ]
+            },
+            {
+              "exerciseId": "plank",
+              "sets": [
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                },
+                {
+                  "reps": 10
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "source": "user"
+    }
+  ],
+  "yogaSequences": [
+    {
+      "id": "sequence-flexibility-beginner",
+      "name": "Flexibility flow (beginner)",
+      "focus": "flexibility",
+      "totalMin": 13.9,
+      "poses": [
+        {
+          "asanaId": "nadi-shodhana",
+          "holdSec": 120
+        },
+        {
+          "asanaId": "marjaryasana-bitilasana",
+          "holdSec": 30
+        },
+        {
+          "asanaId": "tadasana",
+          "holdSec": 30
+        },
+        {
+          "asanaId": "vrksasana",
+          "holdSec": 30
+        },
+        {
+          "asanaId": "bhujangasana",
+          "holdSec": 20
+        },
+        {
+          "asanaId": "balasana",
+          "holdSec": 20
+        },
+        {
+          "asanaId": "uttanasana",
+          "holdSec": 30
+        },
+        {
+          "asanaId": "supta-matsyendrasana",
+          "holdSec": 45
+        },
+        {
+          "asanaId": "dandasana",
+          "holdSec": 30
+        },
+        {
+          "asanaId": "dhyana",
+          "holdSec": 300
+        },
+        {
+          "asanaId": "viparita-karani",
+          "holdSec": 180
+        }
+      ],
+      "source": "user"
+    }
+  ],
+  "activityLog": [
+    {
+      "id": "act-1",
+      "date": "2026-03-02",
+      "kind": "exercise",
+      "refId": "routine-x",
+      "label": "Day A",
+      "durationMin": 8,
+      "estimatedKcal": 41.3,
+      "note": "3/9 sets"
+    },
+    {
+      "id": "act-2",
+      "date": "2026-03-03",
+      "kind": "yoga",
+      "refId": "seq-y",
+      "label": "Morning flow",
+      "durationMin": 20,
+      "estimatedKcal": 55
+    }
+  ],
+  "customMedicines": [
+    {
+      "id": "custom-med",
+      "name": "Custom balm",
+      "brandNames": [
+        "Crocin",
+        "Dolo 650",
+        "Calpol"
+      ],
+      "system": "allopathy",
+      "category": "analgesic",
+      "form": "tablet",
+      "commonUses": [
+        "Fever",
+        "Mild to moderate pain",
+        "Headache"
+      ],
+      "dosageNote": "Commonly sold as 500 mg / 650 mg tablets. Follow the package leaflet or a clinician; do not exceed the stated daily maximum.",
+      "cautions": [
+        "Overdose can cause serious liver damage",
+        "Avoid combining multiple paracetamol-containing products"
+      ],
+      "contraindications": [
+        "Severe liver disease"
+      ],
+      "tags": [
+        "fever",
+        "pain",
+        "otc"
+      ],
+      "evidences": [
+        {
+          "source": "WHO Model List of Essential Medicines",
+          "ref": "23rd list, 2023",
+          "url": "https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.02"
+        },
+        {
+          "source": "NHS medicines A to Z",
+          "ref": "Paracetamol",
+          "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "confidence": "low"
+      },
+      "source": "default"
+    }
+  ],
+  "medicineOverrides": {
+    "paracetamol": {
+      "id": "paracetamol",
+      "name": "Paracetamol",
+      "brandNames": [
+        "Crocin",
+        "Dolo 650",
+        "Calpol"
+      ],
+      "system": "allopathy",
+      "category": "analgesic",
+      "form": "tablet",
+      "commonUses": [
+        "Fever",
+        "Mild to moderate pain",
+        "Headache"
+      ],
+      "dosageNote": "Commonly sold as 500 mg / 650 mg tablets. Follow the package leaflet or a clinician; do not exceed the stated daily maximum.",
+      "cautions": [
+        "Overdose can cause serious liver damage",
+        "Avoid combining multiple paracetamol-containing products"
+      ],
+      "contraindications": [
+        "Severe liver disease"
+      ],
+      "tags": [
+        "fever",
+        "pain",
+        "otc"
+      ],
+      "evidences": [
+        {
+          "source": "WHO Model List of Essential Medicines",
+          "ref": "23rd list, 2023",
+          "url": "https://www.who.int/publications/i/item/WHO-MHP-HPS-EML-2023.02"
+        },
+        {
+          "source": "NHS medicines A to Z",
+          "ref": "Paracetamol",
+          "url": "https://www.nhs.uk/medicines/paracetamol-for-adults/"
+        }
+      ],
+      "verification": {
+        "status": "unverified",
+        "confidence": "low"
+      },
+      "source": "default"
+    }
+  },
+  "medicineStock": [
+    {
+      "medicineId": "paracetamol",
+      "owned": true,
+      "quantity": 2,
+      "unit": "strips",
+      "expiryDate": "2026-12-31",
+      "notes": "Top shelf"
+    },
+    {
+      "medicineId": "custom-med",
+      "owned": true,
+      "quantity": 0,
+      "unit": "ml"
+    }
+  ]
+}

@@ -1,0 +1,51 @@
+{
+  "version": 1,
+  "exportedAt": "2026-01-05T07:30:00.000Z",
+  "profile": {
+    "id": "local",
+    "name": "",
+    "age": 40,
+    "sex": "male",
+    "heightCm": 175,
+    "weightKg": 80,
+    "activityLevel": "light",
+    "workType": "desk",
+    "goal": "maintain",
+    "dietType": "veg",
+    "exclusions": [],
+    "plannerMode": "mealBuilder"
+  },
+  "customFoods": [],
+  "foodOverrides": {},
+  "customRecipes": [],
+  "plans": [
+    {
+      "id": "plan-2025-11-20",
+      "date": "2025-11-20",
+      "meals": [
+        {
+          "name": "Dinner",
+          "items": []
+        }
+      ]
+    }
+  ],
+  "fitness": null,
+  "customExercises": [],
+  "exerciseOverrides": {},
+  "customAsanas": [],
+  "asanaOverrides": {},
+  "workoutRoutines": [],
+  "yogaSequences": [],
+  "activityLog": [],
+  "customMedicines": [],
+  "medicineOverrides": {},
+  "medicineStock": [
+    {
+      "medicineId": "paracetamol",
+      "owned": true,
+      "quantity": 1,
+      "unit": "strips"
+    }
+  ]
+}

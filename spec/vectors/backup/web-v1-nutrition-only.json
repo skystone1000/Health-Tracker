@@ -1,0 +1,25 @@
+{
+  "version": 1,
+  "exportedAt": "2025-11-20T18:00:00.000Z",
+  "profile": {
+    "age": 40,
+    "sex": "male",
+    "heightCm": 175,
+    "weightKg": 80,
+    "activityLevel": "light"
+  },
+  "customFoods": [],
+  "foodOverrides": {},
+  "customRecipes": [],
+  "plans": [
+    {
+      "id": "plan-2025-11-20",
+      "date": "2025-11-20",
+      "meals": [
+        {
+          "name": "Dinner"
+        }
+      ]
+    }
+  ]
+}

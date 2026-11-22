@@ -1,0 +1,35 @@
+{
+    "version": 1,
+    "exportedAt": "2026-11-22T10:00:00Z",
+    "profile": {
+        "id": "local",
+        "name": "Asha",
+        "age": 34,
+        "sex": "female",
+        "heightCm": 162.0,
+        "weightKg": 58.5,
+        "activityLevel": "moderate",
+        "workType": "desk",
+        "goal": "maintain",
+        "dietType": "veg",
+        "exclusions": [
+            "peanut"
+        ],
+        "plannerMode": "mealBuilder"
+    },
+    "customFoods": [],
+    "foodOverrides": {},
+    "customRecipes": [],
+    "plans": [],
+    "fitness": null,
+    "customExercises": [],
+    "exerciseOverrides": {},
+    "customAsanas": [],
+    "asanaOverrides": {},
+    "workoutRoutines": [],
+    "yogaSequences": [],
+    "activityLog": [],
+    "customMedicines": [],
+    "medicineOverrides": {},
+    "medicineStock": []
+}
