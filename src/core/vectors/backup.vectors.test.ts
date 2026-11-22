@@ -113,6 +113,22 @@ const webUnknownKeys = {
   medicineStock: [{ medicineId: medicine0.id, quantity: 1, reminder: { at: "08:00" } }],
 };
 
+/** What the web accepts but Android's editors never write: a negative nutrient, a blank name, a free-text expiry. */
+const webLooseValues = {
+  ...webV1NutritionOnly,
+  exportedAt: "2026-02-10T12:00:00.000Z",
+  customFoods: [
+    {
+      ...food0,
+      id: "home-jaggery",
+      name: "Home jaggery",
+      nutrients: { ...food0.nutrients, macros: { ...food0.nutrients.macros, sugar_g: -2 } },
+    },
+  ],
+  customRecipes: [{ ...recipe0, id: "untitled-recipe", name: "" }],
+  medicineStock: [{ medicineId: medicine0.id, owned: true, quantity: 1, unit: "strips", expiryDate: "soon" }],
+};
+
 const webVersion2 = { ...webFull, version: 2, exportedAt: "2027-01-01T00:00:00.000Z" };
 
 const webInvalidProfile = {
@@ -125,6 +141,7 @@ const FIXTURES: [string, unknown][] = [
   ["web-full", webFull],
   ["web-v1-nutrition-only", webV1NutritionOnly],
   ["web-unknown-keys", webUnknownKeys],
+  ["web-loose-values", webLooseValues],
   ["web-version-2", webVersion2],
   ["web-invalid-profile", webInvalidProfile],
 ];
@@ -155,6 +172,7 @@ describe("backup fixtures", () => {
     expect(BackupSchema.safeParse(webFull).error?.issues ?? []).toEqual([]);
     expect(BackupSchema.safeParse(webV1NutritionOnly).success).toBe(true);
     expect(BackupSchema.safeParse(webUnknownKeys).success).toBe(true);
+    expect(BackupSchema.safeParse(webLooseValues).error?.issues ?? []).toEqual([]);
     expect(BackupSchema.safeParse(webVersion2).success).toBe(false);
     const invalid = BackupSchema.safeParse(webInvalidProfile);
     expect(invalid.success).toBe(false);

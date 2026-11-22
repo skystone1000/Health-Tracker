@@ -1,0 +1,160 @@
+{
+  "version": 1,
+  "exportedAt": "2026-02-10T12:00:00.000Z",
+  "profile": {
+    "age": 40,
+    "sex": "male",
+    "heightCm": 175,
+    "weightKg": 80,
+    "activityLevel": "light"
+  },
+  "customFoods": [
+    {
+      "id": "home-jaggery",
+      "name": "Home jaggery",
+      "aliases": [
+        "Chawal",
+        "Steamed rice",
+        "Boiled rice"
+      ],
+      "category": "Grains & Cereals",
+      "dietTypes": [
+        "veg",
+        "vegan"
+      ],
+      "allergens": [],
+      "servingUnit": "g",
+      "referenceQuantity": 100,
+      "nutrients": {
+        "energy_kcal": 130,
+        "macros": {
+          "protein_g": 2.7,
+          "carbs_g": 28,
+          "fiber_g": 0.4,
+          "fat_g": 0.3,
+          "sugar_g": -2
+        },
+        "vitamins": {
+          "vit_a_ug": 0,
+          "vit_c_mg": 0,
+          "vit_d_ug": 0,
+          "thiamin_b1_mg": 0.02,
+          "riboflavin_b2_mg": 0.01,
+          "niacin_b3_mg": 0.4,
+          "folate_b9_ug": 3,
+          "vit_b12_ug": 0,
+          "vit_e_mg": 0.04,
+          "vit_k_ug": 0
+        },
+        "minerals": {
+          "calcium_mg": 10,
+          "iron_mg": 0.2,
+          "magnesium_mg": 12,
+          "potassium_mg": 35,
+          "sodium_mg": 1,
+          "zinc_mg": 0.5,
+          "phosphorus_mg": 43,
+          "selenium_ug": 7.5
+        }
+      },
+      "evidences": [
+        {
+          "source": "USDA FoodData Central",
+          "ref": "FDC 169756",
+          "value_seen": "130 kcal, 2.69 g protein /100g",
+          "url": "https://fdc.nal.usda.gov/food-search?query=rice%2C%20white%2C%20long-grain%2C%20cooked"
+        },
+        {
+          "source": "IFCT 2017 (ICMR-NIN)",
+          "ref": "Cereal grains — rice raw milled, cooked basis",
+          "value_seen": "~130 kcal /100g cooked",
+          "url": "https://www.nin.res.in/ebooks/IFCT2017.pdf"
+        },
+        {
+          "source": "Open Food Facts",
+          "ref": "Cooked white rice products",
+          "value_seen": "128–132 kcal /100g",
+          "url": "https://world.openfoodfacts.org/cgi/search.pl?search_terms=rice%2C%20white%2C%20long-grain%2C%20cooked"
+        }
+      ],
+      "verification": {
+        "status": "verified",
+        "confidence": "high",
+        "lastReviewed": "2026-06-15"
+      },
+      "source": "default",
+      "editable": true,
+      "mealTypes": [
+        "lunch",
+        "dinner"
+      ],
+      "region": "Pan-Indian",
+      "prep": "boiled",
+      "itemType": "ingredient"
+    }
+  ],
+  "foodOverrides": {},
+  "customRecipes": [
+    {
+      "id": "untitled-recipe",
+      "name": "",
+      "cuisine": "Indian",
+      "dietTypes": [
+        "veg",
+        "vegan"
+      ],
+      "baseFoodIds": [
+        "toor-dal-cooked"
+      ],
+      "servings": 2,
+      "ingredients": [
+        {
+          "foodId": "toor-dal-cooked",
+          "quantity": 300
+        }
+      ],
+      "steps": [
+        "Boil toor dal with turmeric and salt until soft.",
+        "Prepare a tadka of cumin, garlic and dry chillies in a little oil.",
+        "Pour the tadka over the dal and simmer for 2 minutes."
+      ],
+      "notes": "Classic everyday dal. For vegan, temper in oil instead of ghee.",
+      "source": "default",
+      "references": [
+        {
+          "title": "Dal Tadka method",
+          "source": "Nutritionix recipe reference",
+          "url": "https://www.nutritionix.com/search?q=dal%20tadka",
+          "kind": "recipe"
+        },
+        {
+          "title": "Dal Tadka nutrient basis",
+          "source": "USDA FoodData Central",
+          "url": "https://fdc.nal.usda.gov/food-search?query=pigeon%20peas%2C%20mature%20seeds%2C%20cooked",
+          "kind": "nutrition"
+        }
+      ],
+      "mealTypes": []
+    }
+  ],
+  "plans": [
+    {
+      "id": "plan-2025-11-20",
+      "date": "2025-11-20",
+      "meals": [
+        {
+          "name": "Dinner"
+        }
+      ]
+    }
+  ],
+  "medicineStock": [
+    {
+      "medicineId": "paracetamol",
+      "owned": true,
+      "quantity": 1,
+      "unit": "strips",
+      "expiryDate": "soon"
+    }
+  ]
+}
