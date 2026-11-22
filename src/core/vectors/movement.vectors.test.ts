@@ -10,7 +10,7 @@ import { BODY_REGIONS, EQUIPMENT, MUSCLE_GROUPS, SPLIT_TYPES, type Equipment, ty
 import { dayEstimatedKcal, dayVolume } from "../exercise/volume";
 import { FITNESS_GOALS, YOGA_GOALS, type FitnessProfile } from "../fitness";
 import { suggestCounters } from "../yoga/counterpose";
-import { sequenceTotals } from "../yoga/duration";
+import { sequenceEstimatedKcal, sequenceTotals } from "../yoga/duration";
 import { applyAsanaFilters, type AsanaFilter } from "../yoga/filters";
 import { ASANA_FAMILIES, YOGA_FOCI, YOGA_STYLES, type Asana } from "../yoga/schema";
 import { generateSequence } from "../yoga/sequence-engine";
@@ -111,6 +111,25 @@ describe("movement golden vectors", () => {
     writeVectors("generateRoutine", SPEC, cases);
   });
 
+  it("generateRoutine by experience", () => {
+    // generateRoutine's difficulty cap (withinDifficulty) at beginner and advanced; the main file fixes intermediate.
+    const cases: Case[] = [];
+    for (const experience of ["beginner", "advanced"] as const)
+      for (const split of SPLIT_TYPES)
+        for (const days of [2, 3, 5])
+          [LIMITATIONS[0], LIMITATIONS[2]].forEach((limitations, li) => {
+            for (const goal of FITNESS_GOALS) {
+              const fitness: FitnessProfile = { ...baseFitness, experience, splitPreference: split, daysPerWeek: days, equipment: [...EQUIPMENT], limitations, goal };
+              cases.push({
+                name: `${experience} ${split} ${days}d lim${li} ${goal}`,
+                input: { fitness, exercises: EXERCISES_REF },
+                expected: generateRoutine(fitness, exercises),
+              });
+            }
+          });
+    writeVectors("generateRoutineByExperience", SPEC, cases);
+  });
+
   it("dayVolume and dayEstimatedKcal", () => {
     const volume: Case[] = [];
     const kcal: Case[] = [];
@@ -175,5 +194,29 @@ describe("movement golden vectors", () => {
           }
     writeVectors("generateSequence", SPEC, seqCases);
     writeVectors("sequenceTotals", SPEC, totals);
+  });
+
+  it("sequenceEstimatedKcal", () => {
+    // Its own loop and its own rounding (one decimal), so it gets its own vectors rather than riding on metCalories.
+    const asanasById = new Map(asanas.map((a) => [a.id, a]));
+    const cases: Case[] = [];
+    for (const yogaGoal of YOGA_GOALS)
+      for (const yogaLevel of DIFFICULTIES)
+        for (const style of [undefined, ...YOGA_STYLES]) {
+          const seq = generateSequence({ ...baseFitness, yogaGoal, yogaLevel }, asanas, style);
+          for (const weightKg of [48.5, 72]) {
+            cases.push({
+              name: `${yogaGoal} ${yogaLevel} ${style ?? "no style"} ${weightKg}kg`,
+              input: { sequence: seq, asanas: ASANAS_REF, weightKg },
+              expected: sequenceEstimatedKcal(seq, asanasById, weightKg),
+            });
+          }
+        }
+    // A pose whose asana is gone counts nothing; no weight burns nothing.
+    const one = generateSequence(baseFitness, asanas);
+    const withGap = { ...one, poses: [...one.poses, { asanaId: "no-such-asana", holdSec: 60 }] };
+    cases.push({ name: "missing asana", input: { sequence: withGap, asanas: ASANAS_REF, weightKg: 60 }, expected: sequenceEstimatedKcal(withGap, asanasById, 60) });
+    cases.push({ name: "zero weight", input: { sequence: one, asanas: ASANAS_REF, weightKg: 0 }, expected: sequenceEstimatedKcal(one, asanasById, 0) });
+    writeVectors("sequenceEstimatedKcal", SPEC, cases);
   });
 });
