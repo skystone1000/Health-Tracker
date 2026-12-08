@@ -1,5 +1,6 @@
 import { describe, expect, it } from "vitest";
 import {
+  generateDayInWeek,
   generateWeekPlan,
   regenerateDayInWeek,
   scoreWeek,
@@ -333,5 +334,41 @@ describe("regenerateDayInWeek", () => {
 
   it("returns the week unchanged for an unknown date", () => {
     expect(regenerateDayInWeek(profile, targets, foods, week, "2030-01-01", 1)).toEqual(week);
+  });
+});
+
+describe("generateDayInWeek (Day mode)", () => {
+  const date = "2026-12-09"; // a Wednesday
+
+  it("returns a filled day for the date, and a new seed gives a different day", () => {
+    const a = generateDayInWeek(profile, targets, foods, date, 1);
+    const b = generateDayInWeek(profile, targets, foods, date, 2);
+    expect(a.date).toBe(date);
+    expect(a.id).toBe(`plan-${date}`);
+    expect(idsOf(a).length).toBeGreaterThan(0);
+    expect(idsOf(a)).not.toContain("peanut");
+    expect(JSON.stringify(a)).not.toBe(JSON.stringify(b));
+    expect(generateDayInWeek(profile, targets, foods, date, 1)).toEqual(a);
+  });
+
+  it("depends on the date's week, not only the seed", () => {
+    const a = generateDayInWeek(profile, targets, foods, "2026-12-09", 7);
+    const b = generateDayInWeek(profile, targets, foods, "2026-12-16", 7);
+    expect(a.date).not.toBe(b.date);
+  });
+
+  it("is regenerateDayInWeek on the stored week around the date", () => {
+    const existing = generateWeekPlan(profile, targets, foods, { seed: 3, startDate: "2026-12-07" }).days;
+    const day = generateDayInWeek(profile, targets, foods, date, 11, existing);
+    const viaWeek = regenerateDayInWeek(profile, targets, foods, { startDate: "2026-12-07", days: existing, seed: 0 }, date, 11);
+    expect(day).toEqual(viaWeek.days[2]);
+  });
+
+  it("lands near the calorie target", () => {
+    for (let seed = 1; seed <= 20; seed++) {
+      const kcal = planTotals(generateDayInWeek(profile, targets, foods, date, seed), byId).energy_kcal;
+      expect(kcal).toBeGreaterThan(targets.calories * 0.8);
+      expect(kcal).toBeLessThan(targets.calories * 1.2);
+    }
   });
 });

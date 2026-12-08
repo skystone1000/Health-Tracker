@@ -197,6 +197,30 @@ export function regenerateDayInWeek(
   return { ...week, days };
 }
 
+/**
+ * Day mode's "Generate day": one fresh day for `date`, built the way the week
+ * planner builds its days (slot draws + `balanceDay`), with the other days of
+ * that Monday-start week in `existing` feeding the variety memory. A new seed
+ * gives a new day; the same seed and context give the same day.
+ */
+export function generateDayInWeek(
+  profile: UserProfile,
+  targets: WeekTargets,
+  foods: FoodItem[],
+  date: string,
+  seed: number,
+  existing: Plan[] = [],
+): Plan {
+  const startDate = startOfWeek(date);
+  const days: Plan[] = [];
+  for (let i = 0; i < DEFAULT_WEEK_DAYS; i++) {
+    const d = addDays(startDate, i);
+    days.push(existing.find((p) => p.date === d) ?? { id: `plan-${d}`, date: d, meals: [] });
+  }
+  const week = regenerateDayInWeek(profile, targets, foods, { startDate, days, seed: 0 }, date, seed);
+  return week.days.find((d) => d.date === date)!;
+}
+
 // ---------------------------------------------------------------------------
 // Scoring — used to pick the best candidate week and to explain it in the UI
 // ---------------------------------------------------------------------------

@@ -10,7 +10,8 @@ import {
   Tabs,
 } from "@/components/ui";
 import { addDays, dayLabel, todayISO } from "@/core/date";
-import { autoGeneratePlan, createEmptyPlan } from "@/core/planner";
+import { createEmptyPlan } from "@/core/planner";
+import { generateDayInWeek } from "@/core/week-planner";
 import {
   PLANNER_MODES,
   type FoodItem,
@@ -94,7 +95,10 @@ export function Planner() {
 
   const autoGenerate = () => {
     if (!breakdown) return;
-    persist(autoGeneratePlan(profile, breakdown.calories, allFoods, { date }));
+    // Same engine as the week planner (balanced macros, variety against the
+    // rest of this week); a fresh seed each press gives a different day.
+    const targets = { calories: breakdown.calories, protein: breakdown.targets.protein_g };
+    persist(generateDayInWeek(profile, targets, allFoods, date, Date.now(), plans));
   };
 
   const clearPlan = () => persist(createEmptyPlan(date));
