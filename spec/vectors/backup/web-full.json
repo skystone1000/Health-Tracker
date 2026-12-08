@@ -292,6 +292,10 @@
       ],
       "difficulty": "beginner",
       "metValue": 3.8,
+      "contraindications": [
+        "wrist",
+        "shoulder"
+      ],
       "instructions": [
         "Start in a high plank with hands slightly wider than shoulders.",
         "Lower your chest toward the floor, keeping elbows ~45° from the torso.",
@@ -348,6 +352,10 @@
       ],
       "difficulty": "beginner",
       "metValue": 4.3,
+      "contraindications": [
+        "wrist",
+        "shoulder"
+      ],
       "instructions": [
         "Start in a high plank with hands slightly wider than shoulders.",
         "Lower your chest toward the floor, keeping elbows ~45° from the torso.",
@@ -539,20 +547,6 @@
               ]
             },
             {
-              "exerciseId": "bodyweight-squat",
-              "sets": [
-                {
-                  "reps": 10
-                },
-                {
-                  "reps": 10
-                },
-                {
-                  "reps": 10
-                }
-              ]
-            },
-            {
               "exerciseId": "lateral-raise",
               "sets": [
                 {
@@ -601,20 +595,6 @@
               ]
             },
             {
-              "exerciseId": "bodyweight-squat",
-              "sets": [
-                {
-                  "reps": 10
-                },
-                {
-                  "reps": 10
-                },
-                {
-                  "reps": 10
-                }
-              ]
-            },
-            {
               "exerciseId": "lateral-raise",
               "sets": [
                 {
@@ -650,20 +630,6 @@
           "items": [
             {
               "exerciseId": "pushup",
-              "sets": [
-                {
-                  "reps": 10
-                },
-                {
-                  "reps": 10
-                },
-                {
-                  "reps": 10
-                }
-              ]
-            },
-            {
-              "exerciseId": "bodyweight-squat",
               "sets": [
                 {
                   "reps": 10

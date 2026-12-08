@@ -50,6 +50,15 @@ describe("exercise filters", () => {
     expect(isLimited(catalogue[0], ["knee"])).toBe(false);
   });
 
+  it("isLimited matches contraindications either way round, hyphens or spaces", () => {
+    const squat = make({ id: "squat", name: "Squat", contraindications: ["knee", "lower back"] });
+    expect(isLimited(squat, ["knee"])).toBe(true);
+    expect(isLimited(squat, ["Knee pain"])).toBe(true);
+    expect(isLimited(squat, ["lower-back"])).toBe(true);
+    expect(isLimited(squat, ["wrist", "neck"])).toBe(false);
+    expect(isLimited(squat, ["  "])).toBe(false);
+  });
+
   it("applyExerciseFilters filters by search/muscle/region", () => {
     expect(applyExerciseFilters(catalogue, { search: "press" })).toHaveLength(1);
     expect(applyExerciseFilters(catalogue, { muscle: "quads" })).toHaveLength(1);

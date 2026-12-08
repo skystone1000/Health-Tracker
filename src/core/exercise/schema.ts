@@ -58,6 +58,8 @@ export const ExerciseSchema = z.object({
   equipment: z.array(EquipmentSchema).min(1),
   difficulty: DifficultySchema,
   metValue: z.number().positive(), // satisfies BurnsCalories
+  /** Joints/conditions that should avoid it ("knee", "lower back"), matched against fitness limitations. */
+  contraindications: z.array(z.string()).default([]),
   instructions: z.array(z.string()).default([]),
   cues: z.array(z.string()).default([]),
   defaultSets: z.number().int().positive().optional(),

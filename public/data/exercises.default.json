@@ -9,6 +9,7 @@
     "equipment": ["bodyweight"],
     "difficulty": "beginner",
     "metValue": 3.8,
+    "contraindications": ["wrist", "shoulder"],
     "instructions": [
       "Start in a high plank with hands slightly wider than shoulders.",
       "Lower your chest toward the floor, keeping elbows ~45° from the torso.",
@@ -35,6 +36,7 @@
     "equipment": ["barbell"],
     "difficulty": "intermediate",
     "metValue": 5.0,
+    "contraindications": ["shoulder"],
     "instructions": [
       "Lie on a flat bench, grip the bar slightly wider than shoulder width.",
       "Lower the bar to mid-chest with control.",
@@ -61,6 +63,7 @@
     "equipment": ["dumbbell"],
     "difficulty": "intermediate",
     "metValue": 5.0,
+    "contraindications": ["shoulder"],
     "instructions": [
       "Lie on a flat bench holding a dumbbell in each hand at chest level.",
       "Press the dumbbells up until the arms are extended.",
@@ -87,6 +90,7 @@
     "equipment": ["bodyweight"],
     "difficulty": "intermediate",
     "metValue": 8.0,
+    "contraindications": ["shoulder"],
     "instructions": [
       "Hang from a bar with an overhand grip, arms fully extended.",
       "Pull your chest toward the bar by driving the elbows down.",
@@ -113,6 +117,7 @@
     "equipment": ["barbell"],
     "difficulty": "intermediate",
     "metValue": 5.0,
+    "contraindications": ["lower back"],
     "instructions": [
       "Hinge at the hips with a flat back, holding the bar with an overhand grip.",
       "Row the bar toward your lower ribs.",
@@ -139,6 +144,7 @@
     "equipment": ["machine"],
     "difficulty": "beginner",
     "metValue": 5.0,
+    "contraindications": [],
     "instructions": [
       "Sit at the machine and grip the bar wider than shoulder width.",
       "Pull the bar to your upper chest, driving the elbows down.",
@@ -165,6 +171,7 @@
     "equipment": ["barbell"],
     "difficulty": "intermediate",
     "metValue": 5.0,
+    "contraindications": ["shoulder", "lower back"],
     "instructions": [
       "Hold the bar at shoulder height with hands just outside the shoulders.",
       "Press the bar overhead until the arms lock out.",
@@ -191,6 +198,7 @@
     "equipment": ["dumbbell"],
     "difficulty": "beginner",
     "metValue": 3.5,
+    "contraindications": ["shoulder"],
     "instructions": [
       "Stand holding a dumbbell in each hand at your sides.",
       "Raise the arms out to the sides to shoulder height.",
@@ -217,6 +225,7 @@
     "equipment": ["dumbbell"],
     "difficulty": "beginner",
     "metValue": 3.5,
+    "contraindications": [],
     "instructions": [
       "Stand holding a dumbbell in each hand, palms forward.",
       "Curl the weights toward the shoulders.",
@@ -243,6 +252,7 @@
     "equipment": ["bodyweight"],
     "difficulty": "intermediate",
     "metValue": 5.0,
+    "contraindications": ["shoulder", "wrist"],
     "instructions": [
       "Support yourself on parallel bars or a bench with arms extended.",
       "Lower the body by bending the elbows to about 90°.",
@@ -269,6 +279,7 @@
     "equipment": ["bands", "machine"],
     "difficulty": "beginner",
     "metValue": 3.5,
+    "contraindications": [],
     "instructions": [
       "Stand facing a cable/band attachment, elbows tucked.",
       "Extend the elbows to push the handle down.",
@@ -295,6 +306,7 @@
     "equipment": ["dumbbell"],
     "difficulty": "beginner",
     "metValue": 3.0,
+    "contraindications": ["wrist"],
     "instructions": [
       "Rest your forearms on your thighs, palms up, holding dumbbells.",
       "Curl the weights up by flexing the wrists.",
@@ -321,6 +333,7 @@
     "equipment": ["bodyweight"],
     "difficulty": "beginner",
     "metValue": 3.8,
+    "contraindications": [],
     "instructions": [
       "Rest on your forearms and toes with a straight body line.",
       "Brace the abdominals and glutes.",
@@ -347,6 +360,7 @@
     "equipment": ["bodyweight"],
     "difficulty": "intermediate",
     "metValue": 4.0,
+    "contraindications": ["shoulder", "lower back"],
     "instructions": [
       "Hang from a bar with arms extended.",
       "Raise the legs toward horizontal by flexing the hips and abs.",
@@ -373,6 +387,7 @@
     "equipment": ["barbell"],
     "difficulty": "intermediate",
     "metValue": 5.0,
+    "contraindications": ["knee", "lower back", "neck"],
     "instructions": [
       "Rest the bar on your upper back, feet shoulder-width apart.",
       "Squat down by bending the hips and knees until thighs are at least parallel.",
@@ -399,6 +414,7 @@
     "equipment": ["bodyweight"],
     "difficulty": "beginner",
     "metValue": 5.0,
+    "contraindications": ["knee"],
     "instructions": [
       "Stand with feet shoulder-width apart.",
       "Squat down until the thighs are at least parallel to the floor.",
@@ -425,6 +441,7 @@
     "equipment": ["barbell"],
     "difficulty": "intermediate",
     "metValue": 6.0,
+    "contraindications": ["lower back"],
     "instructions": [
       "Hold the bar at hip height with a flat back.",
       "Hinge at the hips, sliding the bar down the thighs until a hamstring stretch.",
@@ -451,6 +468,7 @@
     "equipment": ["barbell"],
     "difficulty": "beginner",
     "metValue": 5.0,
+    "contraindications": [],
     "instructions": [
       "Sit with your upper back against a bench, bar across the hips.",
       "Drive through the heels to lift the hips to full extension.",
@@ -477,6 +495,7 @@
     "equipment": ["bodyweight"],
     "difficulty": "beginner",
     "metValue": 3.5,
+    "contraindications": [],
     "instructions": [
       "Stand tall, optionally with the balls of the feet on a step.",
       "Rise onto the toes as high as possible.",
@@ -503,6 +522,7 @@
     "equipment": ["bodyweight"],
     "difficulty": "intermediate",
     "metValue": 8.0,
+    "contraindications": ["knee", "wrist", "shoulder", "lower back"],
     "instructions": [
       "From standing, drop into a squat and place your hands on the floor.",
       "Kick the feet back to a plank and perform a push-up (optional).",
@@ -529,6 +549,7 @@
     "equipment": ["kettlebell"],
     "difficulty": "intermediate",
     "metValue": 9.8,
+    "contraindications": ["lower back"],
     "instructions": [
       "Stand with a kettlebell on the floor in front of you.",
       "Hinge at the hips and hike the bell back between the legs.",
@@ -555,6 +576,7 @@
     "equipment": ["bodyweight"],
     "difficulty": "beginner",
     "metValue": 8.0,
+    "contraindications": ["knee"],
     "instructions": [
       "Stand with feet together and arms at your sides.",
       "Jump the feet out while raising the arms overhead.",
@@ -581,6 +603,7 @@
     "equipment": ["cardioMachine"],
     "difficulty": "beginner",
     "metValue": 9.8,
+    "contraindications": ["knee"],
     "instructions": [
       "Set a comfortable running pace on the treadmill.",
       "Maintain an upright posture with a relaxed arm swing.",

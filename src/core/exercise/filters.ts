@@ -24,21 +24,24 @@ export function hasAvailableEquipment(
   return ex.equipment.some((e) => available.includes(e));
 }
 
-/** True if a limitation keyword matches the exercise (name/alias/muscle). */
+/** Lower-case, with "lower-back" and "lower back" made the same. */
+const norm = (s: string) => s.trim().toLowerCase().replace(/[-_]+/g, " ").replace(/\s+/g, " ");
+
+/**
+ * True if a limitation matches one of the exercise's contraindications (either
+ * way round, as asanas do), or names the exercise itself (id, name, alias or
+ * muscle — for free-text limitations such as "squat").
+ */
 export function isLimited(ex: Exercise, limitations: string[]): boolean {
   if (!limitations.length) return false;
-  const hay = [
-    ex.id,
-    ex.name,
-    ...ex.aliases,
-    ...ex.primaryMuscles,
-    ...ex.secondaryMuscles,
-  ]
-    .join(" ")
-    .toLowerCase();
+  const hay = norm(
+    [ex.id, ex.name, ...ex.aliases, ...ex.primaryMuscles, ...ex.secondaryMuscles].join(" "),
+  );
+  const contras = (ex.contraindications ?? []).map(norm).filter((c) => c.length > 0);
   return limitations.some((l) => {
-    const t = l.trim().toLowerCase();
-    return t.length > 0 && hay.includes(t);
+    const t = norm(l);
+    if (!t.length) return false;
+    return hay.includes(t) || contras.some((c) => c.includes(t) || t.includes(c));
   });
 }
 
